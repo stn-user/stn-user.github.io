@@ -9,6 +9,7 @@
   <link rel="canonical" href="https://stn-user.github.io/mentions-legales.html">
   <link rel="icon" href="./assets/studio-logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./assets/site.css">
+  <link rel="stylesheet" href="./assets/site-content.css">
   <script src="./assets/site.js" defer></script>
   <title>Mentions légales — Ultimate Software</title>
   <meta property="og:type" content="website">
@@ -23,35 +24,30 @@
 </head>
 <body>
   <a class="skip-link" href="#contenu">Aller au contenu</a>
-  <header class="site-header">
-    <div class="container header-row">
+  <header class="header">
+    <div class="wrap nav">
       <a class="brand" href="./index.html" aria-label="Ultimate Software, accueil">
-        <img src="./assets/studio-logo.svg" width="42" height="42" alt="">
-        <span><strong>Ultimate Software</strong><small>Applications &amp; outils numériques</small></span>
+        <img src="./assets/studio-logo.svg" width="49" height="49" alt="">
+        <span>ULTIMATE<small>SOFTWARE</small></span>
       </a>
-      <nav id="main-navigation" class="main-nav" aria-label="Navigation principale">
+      <nav id="main-navigation" class="navlinks" aria-label="Navigation principale">
         <a href="./index.html">Accueil</a>
         <a href="./famili-ia.html">Famili-IA</a>
-        <a href="./index.html#approche">Notre approche</a>
+        <a href="./index.html#entreprise">Notre entreprise</a>
         <a href="./contact.html">Contact</a>
-        <a aria-current="page" href="./mentions-legales.html">Mentions légales</a>
+        <a class="active" aria-current="page" href="./mentions-legales.html">Mentions légales</a>
       </nav>
-      <a class="button button-primary header-cta" href="./famili-ia.html">Découvrir Famili-IA <span aria-hidden="true">↗</span></a>
-      <button class="menu-toggle" type="button" aria-controls="main-navigation" aria-expanded="false" aria-label="Ouvrir le menu"><span aria-hidden="true">☰</span></button>
+      <a class="navcta" href="./famili-ia.html">Découvrir Famili-IA ↗</a>
+      <button class="hamb" type="button" aria-controls="main-navigation" aria-expanded="false" aria-label="Ouvrir le menu">☰</button>
     </div>
   </header>
 
-  <main class="legal-main container" id="contenu">
+  <main class="legal-main wrap" id="contenu">
     <header class="legal-heading">
       <p class="eyebrow">Informations du site</p>
       <h1>Mentions légales</h1>
       <p>Informations prévues pour l’éditeur et l’hébergeur du site.</p>
     </header>
-    <div class="completion-alert" role="note">
-      <strong>À compléter avant la mise en ligne publique.</strong>
-      <span>Remplacez chaque mention entre crochets par les informations exactes de l’entrepreneur. Ce modèle ne constitue pas un conseil juridique.</span>
-    </div>
-
     <div class="legal-content">
       <section>
         <h2>Éditeur du site</h2>
@@ -94,16 +90,18 @@
     </div>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-row">
-      <p>© EI PELLETIER STEVE — Entrepreneur Individuel · Informations à compléter</p>
-      <nav aria-label="Navigation de pied de page">
+  <footer class="footer">
+    <div class="wrap footrow">
+      <a class="brand" href="./index.html" aria-label="Ultimate Software, accueil"><img src="./assets/studio-logo.svg" width="46" height="46" alt=""><span>ULTIMATE<small>SOFTWARE</small></span></a>
+      <div class="footlinks">
         <a href="./index.html">Accueil</a>
         <a href="./famili-ia.html">Famili-IA</a>
         <a href="./contact.html">Contact</a>
         <a href="https://stn-user.github.io/privacy-policy/">Confidentialité</a>
         <a href="https://stn-user.github.io/privacy-policy/terms.html">CGU</a>
-      </nav>
+        <a href="mailto:ultimatesoftwareprivate@gmail.com">E-mail ↗</a>
+      </div>
+      <div class="copyright">© EI PELLETIER STEVE — Entrepreneur Individuel</div>
     </div>
   </footer>
 </body>

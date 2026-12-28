@@ -1,44 +1,19 @@
-document.documentElement.classList.add("js");
+document.documentElement.classList.add('js');
 
-const menuToggle = document.querySelector(".menu-toggle");
-const mainNavigation = document.querySelector(".main-nav");
-
-if (menuToggle && mainNavigation) {
-  const closeMenu = () => {
-    mainNavigation.classList.remove("open");
-    menuToggle.setAttribute("aria-expanded", "false");
-    menuToggle.setAttribute("aria-label", "Ouvrir le menu");
-  };
-
-  menuToggle.addEventListener("click", () => {
-    const isOpen = mainNavigation.classList.toggle("open");
-    menuToggle.setAttribute("aria-expanded", String(isOpen));
-    menuToggle.setAttribute("aria-label", isOpen ? "Fermer le menu" : "Ouvrir le menu");
+const menu=document.querySelector('.hamb'),nav=document.querySelector('.navlinks');
+if(menu&&nav){
+  menu.addEventListener('click',()=>{
+    const open=nav.classList.toggle('open');
+    menu.setAttribute('aria-expanded',String(open));
+    menu.setAttribute('aria-label',open?'Fermer le menu':'Ouvrir le menu');
   });
-
-  mainNavigation.addEventListener("click", (event) => {
-    if (event.target instanceof Element && event.target.closest("a")) closeMenu();
-  });
-
-  document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape") closeMenu();
+  nav.addEventListener('click',event=>{
+    if(event.target instanceof HTMLAnchorElement&&nav.classList.contains('open')){
+      nav.classList.remove('open');
+      menu.setAttribute('aria-expanded','false');
+      menu.setAttribute('aria-label','Ouvrir le menu');
+    }
   });
 }
-
-document.querySelectorAll("[data-mail-form]").forEach((form) => {
-  form.addEventListener("submit", (event) => {
-    event.preventDefault();
-    const formData = new FormData(form);
-    const subject = String(formData.get("subject") || "Contact depuis le site Ultimate Software").trim();
-    const body = [
-      "Bonjour,",
-      "",
-      String(formData.get("message") || "").trim(),
-      "",
-      `Nom : ${String(formData.get("name") || "").trim()}`,
-      `E-mail : ${String(formData.get("email") || "").trim()}`,
-    ].join("\n");
-
-    window.location.href = `mailto:ultimatesoftwareprivate@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-  });
-});
+const form=document.querySelector('#contact-form');
+if(form){form.addEventListener('submit',e=>{e.preventDefault();const data=new FormData(form);const subject=encodeURIComponent(String(data.get('subject')||'Contact depuis le site'));const body=encodeURIComponent(`Bonjour,\n\n${data.get('message')}\n\nNom : ${data.get('name')}\nEmail : ${data.get('email')}`);location.href=`mailto:ultimatesoftwareprivate@gmail.com?subject=${subject}&body=${body}`;});}
