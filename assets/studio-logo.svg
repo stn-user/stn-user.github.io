@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Logo Ultimate Software</title>
+  <rect x="4" y="4" width="120" height="120" rx="30" fill="#293746"/>
+  <path d="M29 36v31c0 14 21 14 21 0V36M60 43c5-9 30-10 37-1 8 11-2 17-15 20-13 3-23 6-20 17 3 12 27 13 37 4" fill="none" stroke="#f4f6f8" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/>
+  <circle cx="98" cy="93" r="5" fill="#a8bac9"/>
+</svg>

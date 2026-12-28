@@ -1,4 +1,4 @@
-# Site vitrine — Studio logiciel indépendant
+# Site vitrine — Ultimate Software
 
 Site statique HTML/CSS, sans compilation ni dépendance npm. Les liens de pages et
 les ressources sont relatifs pour fonctionner depuis la racine
@@ -22,3 +22,10 @@ Pages → Build and deployment → Source: GitHub Actions**.
 
 Avant la publication, compléter les champs `[À COMPLÉTER]` des mentions légales,
 confirmer l’URL publique Google Play et ajouter la vidéo définitive si souhaité.
+
+## Captures Famili-IA
+
+La galerie utilise quatre captures réelles dans `assets/screenshots/` :
+`ecran-1.png` (accueil), `ecran-2.png` (inventaire), `ecran-3.png` (recherche)
+et `ecran-4.png` (assistant). Pour les remplacer, déposez les nouvelles images
+PNG sous ces mêmes noms dans ce dossier ; les pages les afficheront directement.
