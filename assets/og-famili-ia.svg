@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Famili-IA</title>
+  <desc id="desc">Organisez photos, documents et rappels, avec un traitement local privilégié.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111c36"/>
+      <stop offset="1" stop-color="#283f76"/>
+    </linearGradient>
+    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8571f5"/>
+      <stop offset="1" stop-color="#5296ef"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#background)"/>
+  <circle cx="1000" cy="315" r="250" fill="#7188cc" opacity=".12"/>
+  <circle cx="1000" cy="315" r="190" fill="none" stroke="#cbd8ff" stroke-opacity=".23"/>
+  <rect x="85" y="84" width="74" height="74" rx="22" fill="url(#mark)"/>
+  <path d="M114 137V106h22M114 121h16" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="121" cy="121" r="27" fill="none" stroke="#fff" stroke-opacity=".62" stroke-dasharray="4 7"/>
+  <circle cx="148" cy="121" r="4" fill="#fff"/>
+  <text x="184" y="126" fill="#e2e9fc" font-family="system-ui, sans-serif" font-size="30" font-weight="700">Famili-IA</text>
+  <text x="86" y="283" fill="#fff" font-family="system-ui, sans-serif" font-size="65" font-weight="750" letter-spacing="-2">Photos, documents,</text>
+  <text x="86" y="360" fill="#adc3ff" font-family="system-ui, sans-serif" font-size="65" font-weight="750" letter-spacing="-2">et rappels réunis.</text>
+  <text x="90" y="427" fill="#d8e0f2" font-family="system-ui, sans-serif" font-size="26">Une application familiale qui privilégie le traitement local.</text>
+  <rect x="87" y="493" width="390" height="57" rx="15" fill="#fff" fill-opacity=".12" stroke="#fff" stroke-opacity=".2"/>
+  <text x="111" y="530" fill="#f3f6ff" font-family="system-ui, sans-serif" font-size="22" font-weight="650">Local d’abord · Connecteurs optionnels</text>
+</svg>

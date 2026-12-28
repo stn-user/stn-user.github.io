@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Studio logiciel indépendant</title>
+  <desc id="desc">Des outils numériques utiles, conçus en France, avec une approche locale.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8f9fc"/>
+      <stop offset="1" stop-color="#e7edff"/>
+    </linearGradient>
+    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8571f5"/>
+      <stop offset="1" stop-color="#5296ef"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#background)"/>
+  <circle cx="1000" cy="100" r="240" fill="#dbe6ff" opacity=".66"/>
+  <circle cx="1050" cy="570" r="230" fill="#d9eee7" opacity=".72"/>
+  <rect x="88" y="82" width="75" height="75" rx="23" fill="url(#mark)"/>
+  <path d="M118 135V104h22M118 119h16" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="125.5" cy="119.5" r="27" fill="none" stroke="#fff" stroke-opacity=".62" stroke-dasharray="4 7"/>
+  <circle cx="152.5" cy="119.5" r="4" fill="#fff"/>
+  <text x="188" y="121" fill="#17213a" font-family="system-ui, sans-serif" font-size="24" font-weight="700">STUDIO LOGICIEL · FRANCE</text>
+  <text x="88" y="294" fill="#17213a" font-family="system-ui, sans-serif" font-size="66" font-weight="750" letter-spacing="-2">Des outils numériques</text>
+  <text x="88" y="372" fill="#3156d3" font-family="system-ui, sans-serif" font-size="66" font-weight="750" letter-spacing="-2">qui simplifient le quotidien.</text>
+  <text x="92" y="435" fill="#47516a" font-family="system-ui, sans-serif" font-size="27">Local d’abord · Pensés pour être utiles · Respect de la vie privée</text>
+  <rect x="88" y="501" width="256" height="56" rx="15" fill="#3156d3"/>
+  <text x="116" y="538" fill="#fff" font-family="system-ui, sans-serif" font-size="22" font-weight="650">Découvrir Famili-IA</text>
+</svg>
