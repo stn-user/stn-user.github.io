@@ -3,12 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f8fb">
+  <meta name="theme-color" content="#fbf8f4">
   <meta name="description" content="Création en France d'applications mobiles et d'outils numériques utiles, avec une approche locale et respectueuse de la vie privée.">
   <meta name="robots" content="index,follow">
   <link rel="canonical" href="https://stn-user.github.io/">
   <link rel="icon" href="./assets/studio-logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./assets/site.css">
+  <script src="./assets/site.js" defer></script>
   <title>Ultimate Software — Applications &amp; outils numériques utiles</title>
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
@@ -39,11 +40,14 @@
         <img src="./assets/studio-logo.svg" width="42" height="42" alt="">
         <span><strong>Ultimate Software</strong><small>Applications &amp; outils numériques</small></span>
       </a>
-      <nav class="main-nav" aria-label="Navigation principale">
+      <nav id="main-navigation" class="main-nav" aria-label="Navigation principale">
         <a aria-current="page" href="./index.html">Accueil</a>
         <a href="./famili-ia.html">Famili-IA</a>
-        <a href="#contact">Contact</a>
+        <a href="./index.html#approche">Notre approche</a>
+        <a href="./contact.html">Contact</a>
       </nav>
+      <a class="button button-primary header-cta" href="./famili-ia.html">Découvrir Famili-IA <span aria-hidden="true">↗</span></a>
+      <button class="menu-toggle" type="button" aria-controls="main-navigation" aria-expanded="false" aria-label="Ouvrir le menu"><span aria-hidden="true">☰</span></button>
     </div>
   </header>
 
@@ -52,7 +56,7 @@
       <div class="container home-hero-grid">
         <div class="home-hero-copy">
           <p class="eyebrow"><span class="eyebrow-dot"></span> Logiciels utiles · conçus en France</p>
-          <h1>Le numérique doit <span>simplifier</span> le quotidien.</h1>
+          <h1>Le numérique doit <span>simplifier</span> le quotidien.<span class="hero-second-line">Pas le compliquer.</span></h1>
           <p class="lead">Nous créons des applications mobiles et des outils intelligents pensés pour rendre les gestes de tous les jours plus simples — avec une attention particulière à la vie privée.</p>
           <div class="button-row">
             <a class="button button-primary" href="./famili-ia.html">Découvrir Famili-IA <span aria-hidden="true">→</span></a>
@@ -118,7 +122,7 @@
       </div>
     </section>
 
-    <section class="section privacy-section" aria-labelledby="privacy-title">
+    <section class="section privacy-section" id="approche" aria-labelledby="privacy-title">
       <div class="container privacy-panel">
         <div class="privacy-icon" aria-hidden="true">
           <svg viewBox="0 0 48 48" fill="none">
@@ -157,7 +161,9 @@
       <nav aria-label="Navigation de pied de page">
         <a href="./famili-ia.html">Famili-IA</a>
         <a href="./mentions-legales.html">Mentions légales</a>
-        <a href="mailto:ultimatesoftwareprivate@gmail.com">Contact</a>
+        <a href="./contact.html">Contact</a>
+        <a href="https://stn-user.github.io/privacy-policy/">Confidentialité</a>
+        <a href="https://stn-user.github.io/privacy-policy/terms.html">CGU</a>
       </nav>
     </div>
   </footer>
