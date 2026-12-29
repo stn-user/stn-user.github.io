@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 410" fill="none">
+  <defs>
+    <linearGradient id="glass" x1="144" y1="256" x2="397" y2="383" gradientUnits="userSpaceOnUse"><stop stop-color="#14728d"/><stop offset="1" stop-color="#06172d"/></linearGradient>
+    <linearGradient id="shield" x1="255" y1="43" x2="378" y2="242" gradientUnits="userSpaceOnUse"><stop stop-color="#a1fff1" stop-opacity=".85"/><stop offset=".43" stop-color="#3cdef6" stop-opacity=".45"/><stop offset="1" stop-color="#055888" stop-opacity=".42"/></linearGradient>
+    <linearGradient id="edge" x1="245" y1="44" x2="407" y2="244" gradientUnits="userSpaceOnUse"><stop stop-color="#f0fffa"/><stop offset=".5" stop-color="#75f9e9"/><stop offset="1" stop-color="#328bf1"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#37e9e9" stop-opacity=".6"/><stop offset=".6" stop-color="#279dde" stop-opacity=".23"/><stop offset="1" stop-color="#2052a5" stop-opacity="0"/></radialGradient>
+    <filter id="glow" x="-.5" y="-.5" width="2" height="2"><feGaussianBlur stdDeviation="11"/></filter>
+    <pattern id="grid" width="19" height="19" patternUnits="userSpaceOnUse"><path d="M19 0H0V19" stroke="#92f3ff" stroke-opacity=".13"/></pattern>
+    <path id="shape" d="M322 42c27 20 55 31 88 34v54c0 54-35 92-88 110-53-18-88-56-88-110V76c33-3 61-14 88-34Z"/>
+  </defs>
+  <ellipse cx="314" cy="271" rx="291" ry="131" fill="url(#halo)"/>
+  <g stroke="#70d7f0" stroke-opacity=".18">
+    <path d="M32 269h87l51-32h33M439 235h43l67-45h62M486 305h94l40 23M52 338h52l28-16"/>
+    <circle cx="32" cy="269" r="4"/><circle cx="611" cy="190" r="4"/><circle cx="620" cy="328" r="4"/><circle cx="52" cy="338" r="4"/>
+  </g>
+  <g transform="translate(125 279) skewX(-38) scale(1 .49)">
+    <rect x="0" y="18" width="380" height="191" rx="29" fill="#050f22" stroke="#175d7f" stroke-width="4"/>
+    <rect width="380" height="191" rx="29" fill="url(#glass)" stroke="#4dbde6" stroke-width="3"/>
+    <rect x="13" y="12" width="350" height="165" rx="20" fill="url(#grid)" stroke="#56cdf5" stroke-opacity=".4" stroke-width="2"/>
+    <ellipse cx="195" cy="92" rx="105" ry="69" fill="url(#halo)"/>
+    <g stroke="#55f2f1"><ellipse cx="195" cy="92" rx="77" ry="50" stroke-opacity=".36" stroke-width="2"/><ellipse cx="195" cy="92" rx="59" ry="38" stroke-opacity=".68" stroke-width="2.5"/><ellipse cx="195" cy="92" rx="41" ry="26" stroke-width="3"/></g>
+    <path d="M109 181h162" stroke="#72e9f2" stroke-opacity=".53" stroke-width="2"/>
+  </g>
+  <path d="M246 230h152l40 92H207Z" fill="url(#halo)" opacity=".75"/>
+  <g filter="url(#glow)"><use href="#shape" stroke="#3af6ff" stroke-width="15"/></g>
+  <use href="#shape" fill="url(#shield)" stroke="url(#edge)" stroke-width="5"/>
+  <use href="#shape" transform="translate(36 14) scale(.888)" stroke="#a1ffff" stroke-opacity=".58" stroke-width="2"/>
+  <g transform="translate(286 96)" stroke="#c1fff4" stroke-width="4" stroke-linecap="round">
+    <rect x="9" y="34" width="54" height="43" rx="11" fill="#087693" fill-opacity=".72"/>
+    <path d="M19 33v-9a17 17 0 0 1 34 0v9m-17 19v11"/>
+    <circle cx="36" cy="51" r="3" fill="#c1fff4"/>
+  </g>
+  <g fill="#a5fff0"><circle cx="192" cy="127" r="3"/><circle cx="452" cy="100" r="3.5"/><circle cx="197" cy="212" r="2"/><circle cx="475" cy="181" r="2.8"/><circle cx="161" cy="181" r="2"/><circle cx="426" cy="51" r="2"/></g>
+  <path d="M499 115v18m-9-9h18M155 100v12m-6-6h12m302 146v12m-6-6h12" stroke="#9cffee" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+</svg>

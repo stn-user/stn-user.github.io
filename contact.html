@@ -9,7 +9,6 @@
   <link rel="canonical" href="https://stn-user.github.io/contact.html">
   <link rel="icon" href="./assets/studio-logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./assets/site.css">
-  <link rel="stylesheet" href="./assets/site-content.css">
   <script src="./assets/site.js" defer></script>
   <title>Contact — Ultimate Software</title>
   <meta property="og:type" content="website">
@@ -38,39 +37,53 @@
         <a href="./mentions-legales.html">Mentions légales</a>
       </nav>
       <a class="navcta" href="./famili-ia.html">Découvrir Famili-IA ↗</a>
-      <button class="hamb" type="button" aria-controls="main-navigation" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+      <button class="hamb" type="button" aria-controls="main-navigation" aria-label="Ouvrir le menu" aria-expanded="false"><svg class="site-icon" aria-hidden="true"><use href="./assets/site-icons.svg#menu"></use></svg><span>Menu</span></button>
     </div>
   </header>
 
   <main id="contenu">
-    <section class="subhero">
-      <div class="wrap">
+    <section class="subhero contact-hero">
+      <div class="wrap contact-heading">
         <span class="eyebrow">Contact</span>
         <h1>Échangeons <em>ensemble.</em></h1>
         <p>Une question, une suggestion, un retour d’expérience ou une proposition de collaboration ? N’hésitez pas à nous contacter.</p>
       </div>
     </section>
-    <section class="section" style="padding-top:10px">
+    <section class="section contact-section">
       <div class="wrap contactgrid">
-        <aside class="contactinfo">
-          <span class="eyebrow">Restons en contact</span>
-          <h2>Chaque bonne idée commence par une conversation.</h2>
-          <p>Ultimate Software développe des outils numériques utiles, avec Famili-IA comme premier projet phare.</p>
-          <p><strong>Adresse e-mail</strong><br><a href="mailto:ultimatesoftwareprivate@gmail.com">ultimatesoftwareprivate@gmail.com</a></p>
-          <p><strong>Entreprise</strong><br>EI PELLETIER STEVE — Entrepreneur Individuel</p>
-        </aside>
         <div class="form">
-          <h2>Préparez votre message</h2>
+          <h2>Envoyez-moi un message</h2>
           <p class="fine">Le formulaire ouvre votre logiciel de messagerie avec un brouillon prérempli. Aucun message n’est envoyé ni enregistré par ce site.</p>
           <form id="contact-form">
-            <div class="field"><label for="name">Votre nom</label><input id="name" name="name" required autocomplete="name" placeholder="Comment vous appelez-vous ?"></div>
-            <div class="field"><label for="email">Votre adresse e-mail</label><input id="email" name="email" type="email" required autocomplete="email" placeholder="vous@exemple.fr"></div>
+            <div class="field-row">
+              <div class="field"><label for="firstName">Prénom</label><input id="firstName" name="firstName" required autocomplete="given-name" placeholder="Votre prénom"></div>
+              <div class="field"><label for="lastName">Nom</label><input id="lastName" name="lastName" required autocomplete="family-name" placeholder="Votre nom"></div>
+            </div>
+            <div class="field"><label for="email">Adresse e-mail</label><input id="email" name="email" type="email" required autocomplete="email" placeholder="vous@exemple.fr"></div>
             <div class="field"><label for="subject">Sujet</label><select id="subject" name="subject"><option>Question sur Famili-IA</option><option>Retour d’expérience</option><option>Proposition de collaboration</option><option>Autre demande</option></select></div>
             <div class="field"><label for="message">Votre message</label><textarea id="message" name="message" required placeholder="Écrivez votre message ici..."></textarea></div>
             <button class="btn" type="submit">Préparer mon e-mail ↗</button>
           </form>
           <noscript><p class="fine">JavaScript est désactivé. Écrivez-nous directement à <a href="mailto:ultimatesoftwareprivate@gmail.com">ultimatesoftwareprivate@gmail.com</a>.</p></noscript>
         </div>
+        <aside class="contactinfo" aria-label="Informations de contact">
+          <article class="contact-card">
+            <span class="contact-card-icon" aria-hidden="true"><svg class="site-icon"><use href="./assets/site-icons.svg#mail"></use></svg></span>
+            <div>
+              <h2>Un point de contact</h2>
+              <p>Pour une question sur Famili-IA ou un retour d’expérience, écrivez-nous directement.</p>
+              <a href="mailto:ultimatesoftwareprivate@gmail.com">ultimatesoftwareprivate@gmail.com</a>
+            </div>
+          </article>
+          <article class="contact-card">
+            <span class="contact-card-icon contact-card-icon--idea" aria-hidden="true"><svg class="site-icon"><use href="./assets/site-icons.svg#bulb"></use></svg></span>
+            <div>
+              <h2>Vos idées comptent</h2>
+              <p>Une suggestion ou une amélioration ? Partagez ce qui rendrait l’application plus utile pour votre famille.</p>
+            </div>
+          </article>
+          <p class="contact-legal">Ultimate Software est l’enseigne de EI PELLETIER STEVE — Entrepreneur Individuel.</p>
+        </aside>
       </div>
     </section>
     <section class="cta"><div class="wrap"><h2>Merci de votre intérêt pour Famili-IA.</h2><a class="btn alt" href="./index.html">Retour à l’accueil</a></div></section>

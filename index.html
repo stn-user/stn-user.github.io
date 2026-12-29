@@ -9,7 +9,6 @@
   <link rel="canonical" href="https://stn-user.github.io/">
   <link rel="icon" href="./assets/studio-logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./assets/site.css">
-  <link rel="stylesheet" href="./assets/site-content.css">
   <script src="./assets/site.js" defer></script>
   <title>Ultimate Software — Des outils numériques utiles</title>
   <meta property="og:type" content="website">
@@ -49,7 +48,7 @@
         <a href="./mentions-legales.html">Mentions légales</a>
       </nav>
       <a class="navcta" href="./famili-ia.html">Découvrir Famili-IA ↗</a>
-      <button class="hamb" type="button" aria-controls="main-navigation" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+      <button class="hamb" type="button" aria-controls="main-navigation" aria-label="Ouvrir le menu" aria-expanded="false"><svg class="site-icon" aria-hidden="true"><use href="./assets/site-icons.svg#menu"></use></svg><span>Menu</span></button>
     </div>
   </header>
 
@@ -70,22 +69,31 @@
           </div>
         </div>
         <div class="hero-art hero-shots" aria-label="Captures réelles de Famili-IA">
+          <svg class="hero-orbit" viewBox="0 0 640 540" fill="none" aria-hidden="true">
+            <ellipse cx="339" cy="275" rx="267" ry="137" transform="rotate(-24 339 275)"/>
+            <ellipse cx="339" cy="275" rx="288" ry="166" transform="rotate(-24 339 275)" stroke-dasharray="3 7"/>
+            <path d="M512 69v24m-12-12h24M106 376v14m-7-7h14m434 17v12m-6-6h12"/>
+            <circle cx="562" cy="173" r="4" fill="currentColor"/><circle cx="164" cy="116" r="3" fill="currentColor"/>
+          </svg>
           <figure class="hero-phone hero-phone-one">
             <img src="./assets/screenshots/ecran-1.png" width="1080" height="1920" alt="Écran d’accueil réel de Famili-IA avec recherche de fichiers, rappels et espaces familiaux">
           </figure>
           <figure class="hero-phone hero-phone-two">
             <img src="./assets/screenshots/ecran-4.png" width="1080" height="1920" alt="Écran réel de l’assistant Famili-IA répondant à une question sur les souvenirs familiaux">
           </figure>
+          <div class="hero-callout hero-callout-photos" aria-hidden="true"><svg class="site-icon"><use href="./assets/site-icons.svg#image"></use></svg><span><strong>Photos</strong><small>Souvenirs familiaux</small></span></div>
+          <div class="hero-callout hero-callout-documents" aria-hidden="true"><svg class="site-icon"><use href="./assets/site-icons.svg#file"></use></svg><span><strong>Documents</strong><small>Recherche dans vos fichiers</small></span></div>
+          <div class="hero-art-caption"><span></span> APERÇU DE L’APPLICATION</div>
         </div>
       </div>
     </section>
 
     <div class="wrap">
       <div class="trust" aria-label="Points forts">
-        <div><svg class="site-icon trust-icon" aria-hidden="true"><use href="./assets/famili-ia-icons.svg#i-home"></use></svg> Pensé pour les familles</div>
-        <div><svg class="site-icon trust-icon" aria-hidden="true"><use href="./assets/famili-ia-icons.svg#i-shield"></use></svg> Confidentialité au cœur du projet</div>
-        <div><svg class="site-icon trust-icon" aria-hidden="true"><use href="./assets/famili-ia-icons.svg#i-search"></use></svg> Une recherche utile</div>
-        <div><svg class="site-icon trust-icon" aria-hidden="true"><use href="./assets/famili-ia-icons.svg#i-spark"></use></svg> Simple et intuitif</div>
+        <div><svg class="site-icon trust-icon" aria-hidden="true"><use href="./assets/site-icons.svg#users"></use></svg> Pensé pour les familles</div>
+        <div><svg class="site-icon trust-icon" aria-hidden="true"><use href="./assets/site-icons.svg#lock"></use></svg> Confidentialité au cœur du projet</div>
+        <div><svg class="site-icon trust-icon" aria-hidden="true"><use href="./assets/site-icons.svg#search"></use></svg> Une recherche utile</div>
+        <div><svg class="site-icon trust-icon" aria-hidden="true"><use href="./assets/site-icons.svg#spark"></use></svg> Simple et intuitif</div>
         <div><span class="country-mark" aria-hidden="true">FR</span> Conçu en France</div>
       </div>
     </div>
@@ -99,17 +107,17 @@
         </div>
         <div class="feature-grid">
           <article class="feature">
-            <div class="iconbox" aria-hidden="true"><svg class="site-icon"><use href="./assets/famili-ia-icons.svg#i-search"></use></svg></div>
+            <div class="iconbox icon-chip--mint" aria-hidden="true"><svg class="site-icon"><use href="./assets/site-icons.svg#search"></use></svg></div>
             <h3>Retrouvez</h3>
             <p>Une recherche conçue pour retrouver plus facilement des photos, documents et informations utiles.</p>
           </article>
           <article class="feature">
-            <div class="iconbox" aria-hidden="true"><svg class="site-icon"><use href="./assets/famili-ia-icons.svg#i-file"></use></svg></div>
+            <div class="iconbox icon-chip--blue" aria-hidden="true"><svg class="site-icon"><use href="./assets/site-icons.svg#calendar"></use></svg></div>
             <h3>Organisez</h3>
             <p>Rassemblez ce qui compte et gardez une vue plus claire sur vos souvenirs et échéances.</p>
           </article>
           <article class="feature">
-            <div class="iconbox" aria-hidden="true"><svg class="site-icon"><use href="./assets/famili-ia-icons.svg#i-shield"></use></svg></div>
+            <div class="iconbox icon-chip--green" aria-hidden="true"><svg class="site-icon"><use href="./assets/site-icons.svg#shield"></use></svg></div>
             <h3>Gardez le contrôle</h3>
             <p>Des choix compréhensibles, des accès maîtrisés et une approche qui privilégie le traitement sur l’appareil.</p>
           </article>
@@ -128,12 +136,7 @@
 
     <section class="section" id="entreprise">
       <div class="wrap dark-panel">
-        <div class="privacy-art" aria-hidden="true">
-          <svg viewBox="0 0 120 120" fill="none">
-            <path d="M60 8 102 23v31c0 27-18 48-42 58C36 102 18 81 18 54V23L60 8Z" stroke="currentColor" stroke-width="4"/>
-            <path d="m43 59 12 12 24-26" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </div>
+        <div class="privacy-art" aria-hidden="true"><img src="./assets/bouclier.svg" width="640" height="410" alt="" loading="lazy"></div>
         <div>
           <span class="eyebrow">Notre approche</span>
           <h2>La confiance se construit dans les détails.</h2>
