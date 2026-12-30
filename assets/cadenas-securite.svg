@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 260" width="600" height="260">
+  <defs>
+    <clipPath id="banner-clip">
+      <rect width="600" height="260" rx="24" ry="24" />
+    </clipPath>
+
+    <linearGradient id="wave-back" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#DDF1FA" />
+      <stop offset="100%" stop-color="#BCE3F7" />
+    </linearGradient>
+
+    <linearGradient id="wave-mid" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B5E2F8" />
+      <stop offset="100%" stop-color="#87CEF2" />
+    </linearGradient>
+
+    <linearGradient id="wave-front" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#76C7F0" />
+      <stop offset="100%" stop-color="#4AAEE8" />
+    </linearGradient>
+
+    <linearGradient id="shackle-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E88E5" />
+      <stop offset="50%" stop-color="#1565C0" />
+      <stop offset="100%" stop-color="#0D47A1" />
+    </linearGradient>
+
+    <linearGradient id="body-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1976D2" />
+      <stop offset="100%" stop-color="#0A4595" />
+    </linearGradient>
+
+    <filter id="padlock-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#07377A" flood-opacity="0.22" />
+    </filter>
+  </defs>
+
+  <g clip-path="url(#banner-clip)">
+    <rect width="600" height="260" fill="#F7FBFE" />
+
+    <path d="M 0,105 C 120,75 210,145 340,105 C 450,70 520,100 600,85 L 600,260 L 0,260 Z" fill="url(#wave-back)" />
+    <path d="M 0,145 C 150,185 260,95 410,130 C 500,150 550,115 600,120 L 600,260 L 0,260 Z" fill="url(#wave-mid)" />
+    <path d="M 0,195 C 130,235 280,145 440,175 C 520,190 565,165 600,160 L 600,260 L 0,260 Z" fill="url(#wave-front)" />
+
+    <g filter="url(#padlock-shadow)">
+      <path d="M 258,112 L 258,82 A 42,42 0 0,1 342,82 L 342,112" 
+            fill="none" 
+            stroke="url(#shackle-grad)" 
+            stroke-width="22" 
+            stroke-linecap="round" />
+      
+      <path d="M 254,102 L 254,82 A 46,46 0 0,1 334,50" 
+            fill="none" 
+            stroke="#64B5F6" 
+            stroke-width="3" 
+            stroke-linecap="round" 
+            opacity="0.5" />
+
+      <rect x="235" y="106" width="130" height="112" rx="22" ry="22" fill="url(#body-grad)" />
+      <rect x="236" y="107" width="128" height="110" rx="21" ry="21" fill="none" stroke="#42A5F5" stroke-width="1.5" opacity="0.4" />
+
+      <g fill="#FFFFFF">
+        <circle cx="300" cy="148" r="14" />
+        <path d="M 292,156 L 308,156 L 313,186 C 313.5,189 311,191 308,191 L 292,191 C 289,191 286.5,189 287,186 Z" />
+      </g>
+    </g>
+  </g>
+</svg>
