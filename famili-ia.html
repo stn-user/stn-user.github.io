@@ -3,157 +3,215 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#fbfaf7">
-  <meta name="description" content="Découvrez Famili-IA : une application familiale pour retrouver photos, documents et échéances, avec un traitement local privilégié et des connecteurs cloud optionnels.">
+  <meta name="theme-color" content="#f5f8ff">
+  <meta name="description" content="Retrouvez vos photos et documents avec Famili-IA. Traitement local privilégié, cloud facultatif. Android en préparation, accès de test sur demande.">
   <meta name="robots" content="index,follow">
   <link rel="canonical" href="https://stn-user.github.io/famili-ia.html">
   <link rel="icon" href="./assets/famili-ia-logo.svg" type="image/svg+xml">
+  <link rel="preload" as="image" type="image/webp" fetchpriority="high" href="./assets/photos.webp">
   <link rel="stylesheet" href="./assets/site.css">
-  <script src="./assets/site.js" defer></script>
-  <title>Famili-IA — Retrouvez vos souvenirs</title>
+  <title>Famili-IA – Photos, documents et rappels en famille</title>
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:site_name" content="Ultimate Software">
-  <meta property="og:title" content="Famili-IA — Retrouvez vos photos et documents">
-  <meta property="og:description" content="Une application familiale pour retrouver photos, documents et échéances, avec une approche attentive à la confidentialité.">
+  <meta property="og:title" content="Famili-IA – Photos, documents et rappels en famille">
+  <meta property="og:description" content="Retrouvez vos photos et documents avec Famili-IA. Traitement local privilégié, cloud facultatif. Android en préparation, accès de test sur demande.">
   <meta property="og:url" content="https://stn-user.github.io/famili-ia.html">
-  <meta property="og:image" content="https://stn-user.github.io/assets/og-famili-ia.svg">
-  <meta property="og:image:alt" content="Famili-IA, l’assistant qui aide à organiser photos et documents">
+  <meta property="og:image" content="https://stn-user.github.io/assets/og-famili-ia.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Famili-IA réunit photos, documents et rappels en privilégiant le traitement local.">
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
+      "@id": "https://stn-user.github.io/famili-ia.html#application",
       "name": "Famili-IA",
+      "url": "https://stn-user.github.io/famili-ia.html",
+      "description": "Retrouvez vos photos et documents avec Famili-IA. Traitement local privilégié, cloud facultatif. Android en préparation, accès de test sur demande.",
+      "image": "https://stn-user.github.io/assets/og-famili-ia.png",
       "applicationCategory": "LifestyleApplication",
       "operatingSystem": "Android",
-      "description": "Application familiale pour organiser photos, documents et échéances, avec traitement local privilégié."
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://stn-user.github.io/#organization",
+        "name": "Ultimate Software",
+        "url": "https://stn-user.github.io/"
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Version gratuite",
+          "price": "0.00",
+          "priceCurrency": "EUR",
+          "url": "https://stn-user.github.io/famili-ia.html#offres",
+          "description": "Android en préparation. Sans abonnement."
+        },
+        {
+          "@type": "Offer",
+          "name": "Famili-IA Premium par mois",
+          "price": "3.99",
+          "priceCurrency": "EUR",
+          "url": "https://stn-user.github.io/famili-ia.html#offres",
+          "description": "Android en préparation. Prix localisé et conditions de renouvellement automatique confirmés dans Google Play avant tout achat.",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "3.99",
+            "priceCurrency": "EUR",
+            "billingDuration": "P1M"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Famili-IA Premium par an",
+          "price": "39.99",
+          "priceCurrency": "EUR",
+          "url": "https://stn-user.github.io/famili-ia.html#offres",
+          "description": "Android en préparation. Prix localisé et conditions de renouvellement automatique confirmés dans Google Play avant tout achat.",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "39.99",
+            "priceCurrency": "EUR",
+            "billingDuration": "P1Y"
+          }
+        }
+      ]
     }
   </script>
 </head>
 <body>
   <a class="skip-link" href="#contenu">Aller au contenu</a>
-  <header class="header">
-    <div class="wrap nav">
+  <svg class="symbols" aria-hidden="true">
+  <defs>
+    <g id="lens"><circle cx="13" cy="13" r="9"/><path d="m20 20 9 9M9 12q0-2 3-3" stroke-width="3"/></g><g id="calendar"><rect x="3" y="6" width="26" height="23" rx="4"/><path d="M3 13h26M10 3v6m12-6v6M9 18h1m5 0h1m5 0h1M9 23h1m5 0h1m5 0h1" stroke-width="2.6"/></g><g id="shield"><path d="M16 2Q21 6 28 7V16Q27 24 16 30Q4 24 4 16V7Q10 6 16 2Z"/><path d="m10 15 4 4 8-8" stroke-width="3"/></g><g id="family"><circle cx="11" cy="8" r="5"/><circle cx="23" cy="14" r="4"/><path d="M3 28v-5q0-8 8-8l6 4m-9 3v6m6 0v-3q1-5 8-5t8 6v2Z"/></g><g id="file"><path d="M6 3H19L26 10V29H6ZM18 3V11H26M11 17H21M11 22H19"/></g><path id="star" d="M14 4Q15 16 26 17Q15 18 14 30Q13 18 2 17Q13 16 14 4ZM26 1L27 5 31 6 27 7 26 11 25 7 21 6 25 5Z" fill="currentColor" stroke="none"/>
+  </defs>
+  </svg>
+  <div class="page">
+    <header class="top">
       <a class="brand" href="./index.html" aria-label="Ultimate Software, accueil">
-        <img src="./assets/studio-logo.svg" width="49" height="49" alt="">
-        <span>ULTIMATE<small>SOFTWARE</small></span>
+        <img src="./assets/studio-logo.svg" width="102" height="100" alt="" decoding="async">
+        <img src="./assets/studio-wordmark.svg" width="233" height="80" alt="Ultimate Software" decoding="async">
       </a>
-      <nav class="navlinks" id="main-navigation" aria-label="Navigation principale">
-        <a href="./index.html">Accueil</a>
-        <a class="active" aria-current="page" href="./famili-ia.html">Famili-IA</a>
-        <a href="./index.html#entreprise">Notre entreprise</a>
-        <a href="./contact.html">Contact</a>
-        <a href="./mentions-legales.html">Mentions légales</a>
+      <nav class="menu" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="famili-ia.html" aria-current="page">Famili-IA</a>
+        <a href="contact.html">Contact</a>
       </nav>
-      <a class="navcta" href="#offres">Voir les offres ↓</a>
-      <button class="hamb" type="button" aria-controls="main-navigation" aria-label="Ouvrir le menu" aria-expanded="false"><svg class="site-icon" aria-hidden="true"><use href="./assets/site-icons.svg#menu"></use></svg><span>Menu</span></button>
-    </div>
-  </header>
-
-  <main id="contenu">
-    <section class="subhero">
-      <div class="wrap product-intro">
-        <div class="product-intro-copy">
-          <div class="product-mark">
-            <img src="./assets/famili-ia-logo.svg" width="50" height="50" alt="Logo officiel de Famili-IA">
-            <span>Une application d’Ultimate Software</span>
+      <a class="btn" href="contact.html#android">Accès de test →</a>
+    </header>
+    <main id="contenu">
+      <div class="hero product" id="apercu">
+        <div class="intro">
+          <div class="idapp">
+            <img src="./assets/famili-ia-logo.svg" width="48" height="48" decoding="async" alt="">Famili-IA <small>Android en préparation</small>
           </div>
-          <span class="eyebrow">L’application familiale</span>
-          <h1>Votre assistant pour <em>vos souvenirs.</em></h1>
-          <p>Retrouvez plus facilement une facture, une note ou un souvenir. Les fichiers importés localement sont traités sur l’appareil ; leur original ne quitte pas votre téléphone par Famili-IA. Les connecteurs cloud sont facultatifs et soumis à vos autorisations.</p>
-          <div class="product-actions">
-            <a class="btn" href="https://play.google.com/store/apps/details?id=fr.familiia.app" target="_blank" rel="noopener noreferrer">Disponible sur Google Play ↗</a>
-            <a class="btn alt" href="#fonctionnement">Découvrir le fonctionnement ↓</a>
-          </div>
-          <div class="store-notes"><span class="store-soon">Bientôt disponible sur iOS</span><p class="fine">Fiche publique Google Play à confirmer avant annonce de disponibilité.</p></div>
-        </div>
-        <figure class="product-hero-shot">
-          <img src="./assets/screenshots/ecran-1.png" width="824" height="1830" alt="Capture réelle de l’accueil Famili-IA : recherche de fichiers, rappels à venir et raccourcis familiaux">
-          <figcaption>Un aperçu réel de l’application</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <section class="product-section">
-      <div class="wrap app-video">
-        <div>
-          <span class="eyebrow">En quelques instants</span>
-          <h2>Une organisation plus simple, au quotidien.</h2>
-          <p class="app-video-copy">La vidéo définitive n’est pas encore disponible ; son visuel de couverture est affiché en attendant.</p>
-        </div>
-        <div class="video-frame">
-          <img src="./assets/demo-poster.svg" alt="Visuel officiel de couverture de la démonstration Famili-IA">
-          <p class="video-note">Démonstration vidéo bientôt disponible</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="product-section product-section-tint" id="fonctionnement">
-      <div class="wrap split">
-        <div>
-          <span class="eyebrow">Comment ça fonctionne ?</span>
-          <h2>Retrouver devient plus naturel.</h2>
-          <p class="muted">Famili-IA aide à importer, indexer et retrouver des informations présentes dans les fichiers, selon les formats et fonctions pris en charge.</p>
-          <div class="steps">
-            <div class="step"><div class="stepnum">01</div><div><h3>Ajoutez vos fichiers</h3><p>Importez des documents et photos depuis votre appareil ; les connexions cloud sont optionnelles et dépendent des autorisations du fournisseur.</p></div></div>
-            <div class="step"><div class="stepnum">02</div><div><h3>Retrouvez leur contenu</h3><p>La recherche textuelle et l’OCR local permettent de rechercher les informations extractibles des formats pris en charge.</p></div></div>
-            <div class="step"><div class="stepnum">03</div><div><h3>Consultez vos résultats</h3><p>Parcourez vos éléments indexés et leurs informations pour retrouver plus facilement un document ou un souvenir.</p></div></div>
+          <h1>Toute votre<br>vie numérique.<br><em>Enfin retrouvée.</em></h1>
+          <p>Famili-IA vous aide à retrouver vos photos, documents et souvenirs familiaux, simplement.</p>
+          <div class="row">
+            <a class="btn" href="contact.html#android">Demander un accès →</a>
+            <a class="btn alt" href="#approche">Fonctions ↓</a>
           </div>
         </div>
-        <figure class="product-hero-shot product-hero-shot-secondary">
-          <img src="./assets/screenshots/ecran-2.png" width="824" height="1830" loading="lazy" decoding="async" alt="Capture réelle de l’inventaire Famili-IA affichant des filtres de documents, une photo locale et ses informations de classement">
-          <figcaption>Consultez vos éléments et leurs détails</figcaption>
-        </figure>
+        <div class="device" role="img" aria-label="Illustration du concept de recherche Famili-IA">
+          <div class="phone">
+            <div class="screen">
+              <div class="status">
+                9:41<i></i> ▴ ▮ ▰
+              </div>
+              <div class="word">
+                <img src="./assets/famili-ia-logo.svg" width="48" height="48" decoding="async" alt="">Famili-IA
+                <svg viewBox="0 0 32 32" aria-hidden="true"><use href="#star"/></svg>
+              </div>
+              <div class="search">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><use href="#lens"/></svg>Retrouver un souvenir…
+              </div>
+              <div class="tabs">
+                <span>Photos</span><span>Documents</span><span>Rappels</span>
+              </div>
+              <div class="album">
+                <i class="photo"></i><i class="photo girl"></i><i class="photo sea"></i><i class="photo sunset"></i><i class="photo girl"></i><i class="photo sea"></i>
+              </div>
+            </div>
+          </div>
+          <div class="note vac">
+            <i class="photo sea"></i><strong>Photos<br>de vacances</strong><small>Mes souvenirs</small>
+          </div>
+          <div class="note bill">
+            <svg viewBox="0 0 32 32" aria-hidden="true"><use href="#file"/></svg><strong>Factures</strong><small>Documents</small>
+          </div>
+          <div class="note birth">
+            <svg viewBox="0 0 32 32" aria-hidden="true"><use href="#calendar"/></svg><strong>Anniversaires</strong><small>Mes rappels</small>
+          </div>
+          <div class="note ai">
+            <svg viewBox="0 0 32 32" aria-hidden="true"><use href="#star"/></svg><strong>Une recherche par mot-clé</strong>
+          </div>
+        </div>
       </div>
-    </section>
-
-    <section class="product-section">
-      <div class="wrap">
-        <div class="product-section-head">
-          <span class="eyebrow">Les fonctionnalités</span>
-          <h2>Tout ce qui compte, plus facile à retrouver.</h2>
-          <p>Une expérience organisée autour de la recherche, des documents et des souvenirs familiaux.</p>
-        </div>
-        <div class="product-feature-grid">
-          <article class="product-feature"><div class="product-feature-icon" aria-hidden="true"><svg class="site-icon"><use href="./assets/site-icons.svg#search"></use></svg></div><h3>Recherche dans le contenu</h3><p>Recherche textuelle et OCR local pour les formats compatibles, selon le contenu extractible.</p></article>
-          <article class="product-feature"><div class="product-feature-icon" aria-hidden="true"><svg class="site-icon"><use href="./assets/site-icons.svg#file"></use></svg></div><h3>Documents inclus</h3><p>Retrouvez les fichiers importés et les informations que Famili-IA sait extraire.</p></article>
-          <article class="product-feature"><div class="product-feature-icon" aria-hidden="true"><svg class="site-icon"><use href="./assets/site-icons.svg#phone"></use></svg></div><h3>Sources connectées en option</h3><p>Google Drive, OneDrive et Dropbox peuvent être connectés selon les API et autorisations proposées par chaque fournisseur.</p></article>
-        </div>
+      <div class="trust">
+        <span>
+        <svg viewBox="0 0 32 32" aria-hidden="true"><use href="#family"/></svg>Pensé pour les familles</span><span>
+        <svg viewBox="0 0 32 32" aria-hidden="true"><use href="#shield"/></svg>La confidentialité avant tout</span><span>
+        <svg viewBox="0 0 32 32" aria-hidden="true"><use href="#lens"/></svg>Recherche dans vos fichiers</span>
       </div>
-    </section>
-
-    <section class="product-section">
-      <div class="wrap product-privacy">
-      <div class="privacy-art" aria-hidden="true"><img src="./assets/bouclier.svg" width="640" height="410" alt="" loading="lazy"></div>
-      <div>
-          <span class="eyebrow">Une confidentialité pensée avec soin</span>
-          <h2>Vos fichiers personnels méritent de la clarté.</h2>
-          <p>Famili-IA privilégie le traitement local pour limiter les transmissions inutiles. Les achats intégrés et les sources connectées font intervenir les services externes décrits dans la politique de confidentialité.</p>
-          <ul><li>Les fichiers locaux sont traités sur l’appareil</li><li>Les connexions cloud sont facultatives</li><li>Les données gérées par l’application peuvent être supprimées depuis ses paramètres</li></ul>
-          <p><a href="https://stn-user.github.io/privacy-policy/">Lire la politique de confidentialité ↗</a></p>
+      <section class="features" id="approche">
+        <h2>Vos souvenirs ne devraient<br>jamais se perdre.</h2><i class="photo print sea back"></i><i class="photo print"></i>
+        <svg viewBox="0 0 130 300" class="plant" aria-hidden="true">
+        <defs>
+          <linearGradient id="leaf" x2="0" y2="1"><stop stop-color="#a7b86b"/><stop offset=".48" stop-color="#51712d"/><stop offset=".51" stop-color="#3d6126"/><stop offset="1" stop-color="#1b3d13"/></linearGradient><path id="blade" fill="url(#leaf)" stroke="none" d="M0 0Q-25-40-83-6Q-55-3-37 5Q-20 12 0 0"/>
+        </defs>
+        <path d="M95 300Q55 175 128 23" stroke="#68873c" stroke-width="3"/><use href="#blade" transform="translate(120 40) rotate(6)"/><use href="#blade" transform="translate(108 74) rotate(-36)"/><use href="#blade" transform="translate(96 108) rotate(140)"/><use href="#blade" transform="translate(88 142) rotate(21)"/><use href="#blade" transform="translate(88 176) rotate(-40)"/><use href="#blade" transform="translate(88 210) rotate(130)"/><use href="#blade" transform="translate(88 244) rotate(-58)"/></svg>
+        <div class="cards" id="fonctionnement">
+          <article>
+            <svg viewBox="0 0 32 32" aria-hidden="true"><use href="#lens"/></svg>
+            <h3>Retrouvez</h3>
+            <p>Un mot suffit pour rechercher une facture dans le texte de vos documents compatibles.</p>
+          </article>
+          <article>
+            <svg viewBox="0 0 32 32" aria-hidden="true"><use href="#calendar"/></svg>
+            <h3>Organisez</h3>
+            <p>Annotez vos photos et retrouvez vos souvenirs par date ou par événement.</p>
+          </article>
+          <article>
+            <svg viewBox="0 0 32 32" aria-hidden="true"><use href="#shield"/></svg>
+            <h3>Gardez le contrôle</h3>
+            <p>Choisissez les fichiers à importer et les sources à connecter. Le cloud reste facultatif.</p>
+          </article>
         </div>
-      </div>
-    </section>
-
-    <section class="product-section product-section-tint" id="offres">
-      <div class="wrap">
-        <div class="product-section-head">
-          <span class="eyebrow">Offres</span>
-          <h2>Commencez simplement.</h2>
-          <p>Une version gratuite et une option Premium pour aller plus loin.</p>
+      </section>
+      <section class="privacy">
+        <div class="photo lock">
         </div>
+        <div class="copy">
+          <h2>Votre vie privée<br>n’est pas une <em>option.</em></h2>
+          <p>Famili-IA traite vos fichiers locaux sur votre appareil. Vous décidez si vous souhaitez connecter un espace cloud et quels accès lui accorder.</p>
+          <ul>
+            <li>Traitement local privilégié</li>
+            <li>Aucune publicité</li>
+            <li>Vos données sous votre contrôle</li>
+          </ul>
+        </div>
+        <div class="script">
+          Retrouvez vos souvenirs en toute sérénité
+        </div>
+      </section>
+      <section class="more" id="offres">
+        <div class="tag">
+          Les offres
+        </div>
+        <h2>Gratuit ou <em>Premium ?</em></h2>
         <div class="pricing">
           <article class="plan">
             <div class="plan-heading">
-              <span class="plan-icon" aria-hidden="true">
-                <svg viewBox="0 0 32 32" focusable="false">
-                  <path d="M5 13h22v15H5zM3.5 9.5h25v4h-25zM16 9.5v18M16 9.5H9.8a3.1 3.1 0 1 1 3.1-3.1c0 1.7 1.4 3.1 3.1 3.1Zm0 0h6.2a3.1 3.1 0 1 0-3.1-3.1c0 1.7-1.4 3.1-3.1 3.1Z" />
-                </svg>
-              </span>
-              <div><span class="plan-kicker">Pour commencer</span><h3>Version gratuite</h3></div>
+              <div>
+                <span class="plan-kicker">Pour commencer</span>
+                <h3>Version gratuite</h3>
+              </div>
             </div>
-            <div class="price">Gratuit</div>
+            <div class="price">
+              Gratuit
+            </div>
             <p class="plan-intro">Les essentiels pour organiser et retrouver vos documents et souvenirs, sans abonnement.</p>
             <ul class="plan-features">
               <li>Documents et rappels</li>
@@ -164,21 +222,19 @@
             </ul>
           </article>
           <article class="plan featured">
-            <span class="plan-recommended">Recommandée</span>
             <div class="plan-heading">
-              <span class="plan-icon" aria-hidden="true">
-                <svg viewBox="0 0 32 32" focusable="false">
-                  <path d="m4 9 6.3 5.2L16 5l5.7 9.2L28 9l-2.2 14H6.2L4 9Zm2.7 17h18.6M9 19h14" />
-                  <circle cx="4" cy="8" r="1.5" />
-                  <circle cx="16" cy="4" r="1.5" />
-                  <circle cx="28" cy="8" r="1.5" />
-                </svg>
-              </span>
-              <div><span class="plan-kicker">Pour aller plus loin</span><h3>Famili-IA Premium</h3></div>
+              <div>
+                <span class="plan-kicker">Pour aller plus loin</span>
+                <h3>Famili-IA Premium</h3>
+              </div>
             </div>
             <div class="plan-prices" aria-label="Tarifs Premium">
-              <div class="plan-price-option"><strong>3,99 €</strong><span>par mois</span></div>
-              <div class="plan-price-option"><strong>39,99 €</strong><span>par an</span></div>
+              <div class="plan-price-option">
+                <strong>3,99 €</strong> <span>par mois</span>
+              </div>
+              <div class="plan-price-option">
+                <strong>39,99 €</strong> <span>par an</span>
+              </div>
             </div>
             <p class="plan-intro">Explorez plus loin votre mémoire familiale et posez des questions avancées à l’assistant.</p>
             <ul class="plan-features">
@@ -190,56 +246,61 @@
           </article>
         </div>
         <p class="pricing-note">Le prix localisé, les fonctionnalités incluses et les conditions de renouvellement automatique sont confirmés dans Google Play avant tout achat.</p>
-      </div>
-    </section>
-
-    <section class="product-section">
-      <div class="wrap">
-        <div class="product-section-head">
-          <span class="eyebrow">À découvrir</span>
-          <h2>Une interface faite pour le quotidien.</h2>
-          <p>Quatre captures réelles de Famili-IA.</p>
-        </div>
-        <div class="screenshots-grid">
-          <figure class="screenshot-card"><div class="screenshot-frame"><img src="./assets/screenshots/ecran-1.png" width="824" height="1830" loading="lazy" decoding="async" alt="Écran d’accueil de Famili-IA montrant la recherche, les rappels et les raccourcis familiaux"></div><figcaption><strong>Accueil et rappels</strong><span>Accédez rapidement aux informations utiles.</span></figcaption></figure>
-          <figure class="screenshot-card"><div class="screenshot-frame"><img src="./assets/screenshots/ecran-2.png" width="824" height="1830" loading="lazy" decoding="async" alt="Inventaire Famili-IA avec filtres, photo locale et informations de classement"></div><figcaption><strong>Documents et souvenirs</strong><span>Consultez vos éléments indexés et leurs détails.</span></figcaption></figure>
-          <figure class="screenshot-card"><div class="screenshot-frame"><img src="./assets/screenshots/ecran-3.png" width="824" height="1830" loading="lazy" decoding="async" alt="Résultat de recherche Famili-IA avec informations de copie locale, date et annotations"></div><figcaption><strong>Recherche et résultats</strong><span>Retrouvez un élément et son contexte.</span></figcaption></figure>
-          <figure class="screenshot-card"><div class="screenshot-frame"><img src="./assets/screenshots/ecran-4.png" width="824" height="1830" loading="lazy" decoding="async" alt="Assistant Famili-IA avec exemples de questions, traitement local et zone de saisie"></div><figcaption><strong>Assistant Famili-IA</strong><span>Explorez les questions possibles sur vos fichiers.</span></figcaption></figure>
-        </div>
-      </div>
-    </section>
-
-    <section class="product-section product-section-tint">
-      <div class="wrap">
-        <div class="product-section-head"><span class="eyebrow">Questions fréquentes</span><h2>Ce qu’il faut savoir.</h2></div>
-        <div class="product-faq">
-          <details><summary>La version gratuite est-elle complète ? Que comprend Premium ?</summary><p>Famili-IA propose une version gratuite et une option Premium à 3,99 € par mois ou 39,99 € par an. Les fonctionnalités incluses, le prix localisé et les conditions de renouvellement sont présentés par la boutique avant l’achat. L’abonnement se renouvelle automatiquement sauf résiliation depuis la boutique selon ses modalités.</p></details>
-          <details><summary>Famili-IA fonctionne-t-elle hors ligne et comment protège-t-elle ma vie privée ?</summary><p>Les fichiers locaux et les traitements disponibles sur l’appareil peuvent être utilisés sans connecter de source cloud. Certaines fonctions nécessitent une connexion, notamment la connexion à un fournisseur cloud ou le téléchargement initial de ressources. Consultez la <a href="https://stn-user.github.io/privacy-policy/">politique de confidentialité</a> pour les détails.</p></details>
-          <details><summary>L’application est-elle disponible sur Android et iOS ?</summary><p>La version Android est la plateforme prévue pour la disponibilité actuelle. La version iOS est en préparation et n’est pas annoncée comme disponible pour le moment.</p></details>
-          <details><summary>Comment supprimer mes données ?</summary><p>Les copies et données enregistrées par Famili-IA peuvent être supprimées depuis l’application. Cette suppression ne supprime pas les fichiers originaux stockés sur votre appareil ou chez un fournisseur cloud.</p></details>
-        </div>
-      </div>
-    </section>
-
-    <section class="closing-product">
-      <div class="wrap">
-        <span class="eyebrow">Famili-IA</span>
-        <h2>Retrouvez plus facilement ce qui compte pour vous.</h2>
-        <a class="btn white" href="./contact.html">Contacter Ultimate Software →</a>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="wrap footrow">
-      <a class="brand" href="./index.html" aria-label="Ultimate Software, accueil"><img src="./assets/studio-logo.svg" width="46" height="46" alt=""><span>ULTIMATE<small>SOFTWARE</small></span></a>
-      <div class="footlinks">
-        <a href="./index.html">Accueil</a><a href="./mentions-legales.html">Mentions légales</a><a href="./contact.html">Contact</a>
-        <a href="https://stn-user.github.io/privacy-policy/">Confidentialité</a><a href="https://stn-user.github.io/privacy-policy/terms.html">CGU</a>
+        <h2 id="faq">Questions fréquentes</h2>
+        <details>
+          <summary>Comment demander un accès sur Android&nbsp;?</summary>
+          <p>La version Android est en préparation. Vous pouvez <a href="./contact.html#android">demander un accès de test</a> à Ultimate Software. La version iOS est en préparation et n’est pas annoncée comme disponible pour le moment.</p>
+        </details>
+        <details>
+          <summary>Famili-IA fonctionne-t-elle hors ligne et comment protège-t-elle ma vie privée&nbsp;?</summary>
+          <p>Les fichiers locaux et les traitements disponibles sur l’appareil peuvent être utilisés sans connecter de source cloud. Certaines fonctions nécessitent une connexion, notamment la connexion à un fournisseur cloud ou le téléchargement initial de ressources. Consultez la <a href="https://stn-user.github.io/privacy-policy/">politique de confidentialité</a> pour les détails.</p>
+        </details>
+        <details>
+          <summary>La version gratuite est-elle complète ? Que comprend Premium&nbsp;?</summary>
+          <p>Famili-IA propose une version gratuite et une option Premium à 3,99 € par mois ou 39,99 € par an. Les fonctionnalités incluses, le prix localisé et les conditions de renouvellement sont présentés par la boutique avant l’achat. L’abonnement se renouvelle automatiquement sauf résiliation depuis la boutique selon ses modalités.</p>
+        </details>
+        <details>
+          <summary>Quels fichiers restent sur mon appareil&nbsp;?</summary>
+          <p>Les fichiers importés localement sont traités sur l’appareil ; leur original ne quitte pas votre téléphone par Famili-IA. Les connecteurs cloud sont facultatifs et soumis à vos autorisations.</p>
+          <p>Famili-IA privilégie le traitement local pour limiter les transmissions inutiles. Les achats intégrés et les sources connectées font intervenir les services externes décrits dans la politique de confidentialité.</p>
+          <ul>
+            <li>Les fichiers locaux sont traités sur l’appareil</li>
+            <li>Les connexions cloud sont facultatives</li>
+            <li>Les données gérées par l’application peuvent être supprimées depuis ses paramètres</li>
+          </ul>
+          <p>
+          <a href="https://stn-user.github.io/privacy-policy/">Lire la politique de confidentialité ↗</a></p>
+        </details>
+        <details>
+          <summary>Comment supprimer mes données&nbsp;?</summary>
+          <p>Les copies et données enregistrées par Famili-IA peuvent être supprimées depuis l’application. Cette suppression ne supprime pas les fichiers originaux stockés sur votre appareil ou chez un fournisseur cloud.</p>
+        </details>
+      </section>
+      <section class="cta">
+        <i class="photo girl print"></i>
+        <svg class="heart" viewBox="0 0 210 100"><path d="M-5 80Q100 92 137 44C165 0 126-1 124 25C91-16 87 85 213 57"/></svg>
+        <h2>Et si retrouver un souvenir devenait <br>aussi simple que <em>le chercher&nbsp;?</em></h2>
+        <a class="btn" href="contact.html#android">Demander un accès Android →</a>
+      </section>
+    </main>
+    <footer>
+      <a class="brand" href="./index.html" aria-label="Ultimate Software, accueil">
+        <img src="./assets/studio-logo.svg" width="102" height="100" alt="" decoding="async">
+        <img src="./assets/studio-wordmark.svg" width="233" height="80" alt="Ultimate Software" decoding="async">
+      </a>
+      <p>Des outils numériques conçus en France</p>
+      <div class="offer">
+        <a href="famili-ia.html">Famili-IA</a>
+        <a href="./mentions-legales.html">Mentions légales</a>
+        <a href="https://stn-user.github.io/privacy-policy/">Confidentialité</a>
+        <a href="https://stn-user.github.io/privacy-policy/terms.html">CGU</a>
+        <a href="./contact.html">Contact</a>
         <a href="mailto:ultimatesoftwareprivate@gmail.com">E-mail ↗</a>
       </div>
-      <div class="copyright">© EI PELLETIER STEVE — Entrepreneur Individuel · Famili-IA</div>
-    </div>
-  </footer>
+      <div class="copyright">
+        © EI PELLETIER STEVE — Entrepreneur Individuel · Famili-IA
+      </div>
+    </footer>
+  </div>
 </body>
 </html>
