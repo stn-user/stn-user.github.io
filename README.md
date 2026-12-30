@@ -29,6 +29,8 @@ La galerie utilise quatre captures réelles dans `assets/screenshots/` :
 `ecran-1.png` (accueil), `ecran-2.png` (inventaire), `ecran-3.png` (recherche)
 et `ecran-4.png` (assistant). Pour les remplacer, déposez les nouvelles images
 PNG sous ces mêmes noms dans ce dossier ; les pages les afficheront directement.
+Le script `npm run screenshots:play-store` du projet voisin `../famili-ia`
+génère ces captures brutes (824 × 1830) en plus des visuels marketing Google Play.
 
 ## Contact
 
